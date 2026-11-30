@@ -1,5 +1,5 @@
 {
- "scanned": "2026-11-23",
+ "scanned": "2026-11-30",
  "queries": {
   "식당": [
    "논산 식당",
@@ -13,8 +13,8 @@
    "논산 베이커리"
   ]
  },
- "total_new_opening": 31,
- "already_known": 22,
+ "total_new_opening": 30,
+ "already_known": 21,
  "candidates": [
   {
    "pid": "2021121191",
@@ -23,7 +23,7 @@
    "addr": "충남 논산시 시민로132번길 52-4 1층 깍뚝",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 95,
+   "visitor_reviews": 132,
    "queries": [
     "논산 식당"
    ]
@@ -83,7 +83,7 @@
    "addr": "충남 논산시 시민로 293",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 3,
+   "visitor_reviews": 4,
    "queries": [
     "논산 식당"
    ]
@@ -95,7 +95,7 @@
    "addr": "충남 논산시 광석면 천동1길 41-26 1층",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 18,
+   "visitor_reviews": 19,
    "queries": [
     "논산 식당"
    ]
@@ -119,7 +119,7 @@
    "addr": "충남 논산시 부적면 신풍길 100 1층",
    "kind": "카페",
    "known": false,
-   "visitor_reviews": 155,
+   "visitor_reviews": 165,
    "queries": [
     "논산 식당"
    ]
