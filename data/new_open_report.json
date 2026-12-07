@@ -1,5 +1,5 @@
 {
- "scanned": "2026-11-30",
+ "scanned": "2026-12-07",
  "queries": {
   "식당": [
    "논산 식당",
@@ -13,8 +13,8 @@
    "논산 베이커리"
   ]
  },
- "total_new_opening": 30,
- "already_known": 21,
+ "total_new_opening": 28,
+ "already_known": 19,
  "candidates": [
   {
    "pid": "2021121191",
@@ -23,7 +23,19 @@
    "addr": "충남 논산시 시민로132번길 52-4 1층 깍뚝",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 132,
+   "visitor_reviews": 166,
+   "queries": [
+    "논산 식당"
+   ]
+  },
+  {
+   "pid": "1975189254",
+   "name": "끼리끼리",
+   "category": "치킨,닭강정",
+   "addr": "충남 논산시 양촌면 황산벌로1098번길 85-4 1층 끼리끼리",
+   "kind": "식당",
+   "known": false,
+   "visitor_reviews": 2,
    "queries": [
     "논산 식당"
    ]
@@ -35,7 +47,7 @@
    "addr": "충남 논산시 은진면 방축길 26 1층 덕담",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 139,
+   "visitor_reviews": 142,
    "queries": [
     "논산 식당"
    ]
@@ -59,7 +71,7 @@
    "addr": "충남 논산시 강경읍 금백로 129 1층",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 3,
+   "visitor_reviews": 4,
    "queries": [
     "논산 식당"
    ]
@@ -89,18 +101,6 @@
    ]
   },
   {
-   "pid": "2058715568",
-   "name": "천동국밥",
-   "category": "국밥",
-   "addr": "충남 논산시 광석면 천동1길 41-26 1층",
-   "kind": "식당",
-   "known": false,
-   "visitor_reviews": 19,
-   "queries": [
-    "논산 식당"
-   ]
-  },
-  {
    "pid": "2007656011",
    "name": "한식요리주점 개성",
    "category": "요리주점",
@@ -119,7 +119,7 @@
    "addr": "충남 논산시 부적면 신풍길 100 1층",
    "kind": "카페",
    "known": false,
-   "visitor_reviews": 165,
+   "visitor_reviews": 172,
    "queries": [
     "논산 식당"
    ]
