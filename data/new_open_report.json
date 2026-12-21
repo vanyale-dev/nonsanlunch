@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-14",
+ "scanned": "2026-12-21",
  "queries": {
   "식당": [
    "논산 식당",
@@ -13,7 +13,7 @@
    "논산 베이커리"
   ]
  },
- "total_new_opening": 28,
+ "total_new_opening": 29,
  "already_known": 19,
  "candidates": [
   {
@@ -23,7 +23,7 @@
    "addr": "충남 논산시 시민로132번길 52-4 1층 깍뚝",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 197,
+   "visitor_reviews": 227,
    "queries": [
     "논산 식당"
    ]
@@ -47,7 +47,7 @@
    "addr": "충남 논산시 은진면 방축길 26 1층 덕담",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 139,
+   "visitor_reviews": 147,
    "queries": [
     "논산 식당"
    ]
@@ -65,13 +65,13 @@
    ]
   },
   {
-   "pid": "2037652601",
-   "name": "정식당",
-   "category": "한식",
-   "addr": "충남 논산시 강경읍 계백로105번길 8-23 강경 대흥시장 내",
+   "pid": "3669754442",
+   "name": "일품대패 취암점",
+   "category": "육류,고기요리",
+   "addr": "충남 논산시 중앙로410번길 13-4 101호",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": null,
+   "visitor_reviews": 20,
    "queries": [
     "논산 식당"
    ]
@@ -95,7 +95,7 @@
    "addr": "충남 논산시 중앙로 128 진성빌딩 102호",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 69,
+   "visitor_reviews": 85,
    "queries": [
     "논산 식당"
    ]
@@ -113,13 +113,25 @@
    ]
   },
   {
+   "pid": "3749400232",
+   "name": "다율플라워카페",
+   "category": "카페,디저트",
+   "addr": "충남 논산시 강경읍 계백로229번길 40-17 3층 304호",
+   "kind": "카페",
+   "known": false,
+   "visitor_reviews": null,
+   "queries": [
+    "논산 카페"
+   ]
+  },
+  {
    "pid": "2004303964",
    "name": "카이로스",
    "category": "카페,디저트",
    "addr": "충남 논산시 부적면 신풍길 100 1층",
    "kind": "카페",
    "known": false,
-   "visitor_reviews": 176,
+   "visitor_reviews": 181,
    "queries": [
     "논산 식당"
    ]
