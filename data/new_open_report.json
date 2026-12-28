@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-21",
+ "scanned": "2026-12-28",
  "queries": {
   "식당": [
    "논산 식당",
@@ -13,9 +13,21 @@
    "논산 베이커리"
   ]
  },
- "total_new_opening": 29,
- "already_known": 19,
+ "total_new_opening": 30,
+ "already_known": 21,
  "candidates": [
+  {
+   "pid": "3612209747",
+   "name": "김밥소리",
+   "category": "종합분식",
+   "addr": "충남 논산시 해월로 229 김밥소리",
+   "kind": "식당",
+   "known": false,
+   "visitor_reviews": null,
+   "queries": [
+    "논산 식당"
+   ]
+  },
   {
    "pid": "2021121191",
    "name": "깍뚝",
@@ -23,19 +35,7 @@
    "addr": "충남 논산시 시민로132번길 52-4 1층 깍뚝",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 227,
-   "queries": [
-    "논산 식당"
-   ]
-  },
-  {
-   "pid": "1975189254",
-   "name": "끼리끼리",
-   "category": "치킨,닭강정",
-   "addr": "충남 논산시 양촌면 황산벌로1098번길 85-4 1층 끼리끼리",
-   "kind": "식당",
-   "known": false,
-   "visitor_reviews": 2,
+   "visitor_reviews": 260,
    "queries": [
     "논산 식당"
    ]
@@ -47,19 +47,7 @@
    "addr": "충남 논산시 은진면 방축길 26 1층 덕담",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 147,
-   "queries": [
-    "논산 식당"
-   ]
-  },
-  {
-   "pid": "2092986605",
-   "name": "미소쌀국수",
-   "category": "아시아음식",
-   "addr": "충남 논산시 중앙로 484 1층",
-   "kind": "식당",
-   "known": false,
-   "visitor_reviews": 1,
+   "visitor_reviews": 189,
    "queries": [
     "논산 식당"
    ]
@@ -71,19 +59,19 @@
    "addr": "충남 논산시 중앙로410번길 13-4 101호",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 20,
+   "visitor_reviews": 40,
    "queries": [
     "논산 식당"
    ]
   },
   {
-   "pid": "2036818952",
-   "name": "지코바치킨 논산1호점",
-   "category": "치킨,닭강정",
-   "addr": "충남 논산시 시민로 293",
+   "pid": "2037652601",
+   "name": "정식당",
+   "category": "한식",
+   "addr": "충남 논산시 강경읍 계백로105번길 8-23 강경 대흥시장 내",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 6,
+   "visitor_reviews": null,
    "queries": [
     "논산 식당"
    ]
@@ -95,7 +83,7 @@
    "addr": "충남 논산시 중앙로 128 진성빌딩 102호",
    "kind": "식당",
    "known": false,
-   "visitor_reviews": 85,
+   "visitor_reviews": 89,
    "queries": [
     "논산 식당"
    ]
@@ -119,9 +107,9 @@
    "addr": "충남 논산시 강경읍 계백로229번길 40-17 3층 304호",
    "kind": "카페",
    "known": false,
-   "visitor_reviews": null,
+   "visitor_reviews": 2,
    "queries": [
-    "논산 카페"
+    "논산 식당"
    ]
   },
   {
@@ -131,7 +119,7 @@
    "addr": "충남 논산시 부적면 신풍길 100 1층",
    "kind": "카페",
    "known": false,
-   "visitor_reviews": 181,
+   "visitor_reviews": 189,
    "queries": [
     "논산 식당"
    ]
